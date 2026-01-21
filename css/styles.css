@@ -155,20 +155,23 @@ button {
 
 /*PROMO*/
 .promo {
-  background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office.jpg);
-  background-color: #2e2f42;
+  background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office-mob.jpg);
   background-repeat: no-repeat;
   background-size: cover;
 
   background-position: center;
   margin: 0 auto;
+  padding: 72px 36px;
+}
 
-  padding: 72px 0;
+@media (min-resolution: 2x) {
+  .promo {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office-mob-2.jpg);
+  }
 }
 
 .promo-wrapper {
   margin: 0 auto;
-
   max-width: 216px;
 }
 
@@ -195,12 +198,13 @@ button {
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   cursor: pointer;
   margin: 0 auto;
-  padding: 16px 32px;
+  padding: 16px 0;
   border-radius: 4px;
   border: none;
   transition-property: background-color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  width: 169px;
 }
 
 
@@ -858,8 +862,14 @@ button {
   }
 
   .promo {
-    max-width: 768px;
-    padding: 112px 0;
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office-tab.jpg);
+    padding: 112px 120px;
+  }
+
+  @media (min-resolution: 2x) {
+    .promo {
+      background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office-tab-2.jpg);
+    }
   }
 
   .promo-wrapper {
@@ -914,12 +924,19 @@ button {
   }
 
   .promo {
+    background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office.jpg);
     max-width: 1440px;
     padding: 188px 0;
   }
 
+  @media (min-resolution: 2x) {
+    .promo {
+      background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/people-office-2.jpg);
+    }
+  }
+
   .promo-wrapper {
-    max-width: 496px;
+
     margin-bottom: 48px;
   }
 
