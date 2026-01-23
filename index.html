@@ -42,20 +42,76 @@
           </li>
         </ul>
       </address>
-      <button class="header-btn-mob" type="button">
+      <button class="header-btn-mob" type="button" data-menu-open>
         <svg class="header-icon-mob" width="24" height="24">
           <use href="./images/icons.svg#icon-btn_menu"></use>
         </svg>
       </button>
     </div>
 
-    <div class="mobile-menu is-open">
+    <div class="mobile-menu" data-menu>
       <div class="container mobile-menu-container">
-        <button class="mobile-menu-btn">
+        <button class="mobile-menu-btn" data-menu-close>
           <svg class="mobile-menu-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
         </button>
+        <nav class="mobile-nav">
+          <ul class="mobile-nav-list">
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link current" href="./index.html">Studio</a>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="">Portfolio</a>
+            </li>
+            <li class="mobile-nav-item">
+              <a class="mobile-nav-link" href="">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+        <address class="mobile-address">
+          <ul class="mobile-address-list">
+            <li class="mobile-address-item">
+              <a class="mobile-address-link current" href="mailto:info@devstudio.com">info@devstudio.com</a>
+            </li>
+            <li class="mobile-address-item">
+              <a class="mobile-address-link" href="tel:+110001111111">+11 (000) 111-11-11</a>
+            </li>
+          </ul>
+        </address>
+
+        <ul class="mobile-social-list">
+          <li class="mobile-social-item">
+            <a class="mobile-social-link" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+              <svg class="mobile-social-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mobile-social-item">
+            <a class="mobile-social-link" href="https://x.com/" target="_blank" rel="noopener noreferrer">
+              <svg class="mobile-social-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mobile-social-item">
+            <a class="mobile-social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+              <svg class="mobile-social-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="mobile-social-item">
+            <a class="mobile-social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+              <svg class="mobile-social-icon" width="16" height="16">
+                <use href="./images/icons.svg#icon-linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+
       </div>
     </div>
   </header>
@@ -439,7 +495,7 @@
     </div>
   </footer> -->
 
-  <!-- <div class="modal-overlay" data-modal>
+  <div class="modal-overlay" data-modal>
     <div class="modal">
       <button aria-label="close" type="button" class="modal-btn-close" data-modal-close>
         <svg class="modal-close-icon" width="8" height="8">
@@ -493,7 +549,7 @@
       </form>
     </div>
   </div>
--->
+  <script src="./js/menu.js"></script>
   <script src="./js/modal.js"></script>
 </body>
 
