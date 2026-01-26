@@ -75,7 +75,7 @@ button {
 }
 
 .header-logo {
-  padding: 16px 0;
+  padding: 17px 0;
   display: block;
 }
 
@@ -136,14 +136,15 @@ button {
   position: absolute;
   top: 24px;
   right: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: transparent;
   border: 1px solid #e7e9fc;
   border-radius: 50%;
   width: 24px;
   height: 24px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+
   padding: 0;
 }
 
