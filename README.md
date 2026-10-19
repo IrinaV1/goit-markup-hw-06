@@ -4,7 +4,7 @@
 
 A responsive website for a web design and development studio, built with HTML and CSS. The project focuses on responsive layouts, adaptive images, mobile navigation, and pixel-perfect implementation based on a Figma design.
 
-[**Live Demo**](#) · [**GitHub Repository**](#)
+[**Live Demo**](https://irinav1.github.io/web-studio/) · [**GitHub Repository**](https://github.com/IrinaV1/web-studio)
 
 ## Features
 
